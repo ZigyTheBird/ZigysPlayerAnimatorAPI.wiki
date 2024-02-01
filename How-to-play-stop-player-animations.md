@@ -1,0 +1,21 @@
+# Using Java code
+Simply use the PlayerAnimAPI class on server side or the PlayerAnimAPIClient for.. you get it.  
+The methods have Java docs so you should be fine on that front just choose the method that best fits what you want to do.
+
+# Using commands
+The command for playing animations is /playPlayerAnimation and you can either just give it an animation ID or A LOT of paramaters which you will get introduced to further into this wiki page.  
+The command for stopping animations is /stopPlayerAnimation which takes the ID of the animation you want to cancel.
+
+## Default values
+All paramaters except numerical ones can be set to null.  
+Set the numerical ones to -1 in order to use the default value.
+
+# The Paramaters
+* Player/Level: Pretty self explanatory.
+* animationID: Just a ResourceLocation that points to the animation.
+* fadeLength: How long it takes to transition to your animation (in ticks).
+* easeID: Give the `dev.kosmx.playerAnim.core.util` class a good look.
+* firstPersonEnabled: Whether your animation gets played in first person (Like Better Combat)
+* important: Important animations cannot be overriden by unimportant and EmoteCraft ones.
+* playerParts: A Java class for disabling modification of certain player parts. Can be represented by strings for commands but for now just set it as null.
+* modifiers: You can find out more about those in their dedicated wiki page.
