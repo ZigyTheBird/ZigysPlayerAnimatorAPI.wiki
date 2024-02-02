@@ -1,1 +1,16 @@
-placeholder.
+Modifiers... well modify the player animation.  
+Since modifiers are client side only this API has a class called CommonModifer.  
+It's constructor takes a ResourceLocation and a JsonObject for holding data.  
+Take a look at this example:  
+```
+    public static final ResourceLocation LENGTH_MODIFIER = new ResourceLocation("playeranimatorapi", "length");
+
+    public static void playPlayerAnim(ServerLevel level, Player player, ResourceLocation anim, float desiredLength) {
+        JsonObject json = new JsonObject();
+        json.addProperty("desiredLength", desiredLength);
+        PlayerAnimAPI.playPlayerAnim(level, player, anim, null, new ArrayList<>(){{add(new CommonModifier(LENGTH_MODIFIER, json));}}, true);
+    }
+```
+As you can see we made a CommonModifier with the ResourceLocation of the length modifier and put it's desiredLength value inside a new JsonObject.  
+Take a look at the `zigy.playeranimatorapi.registry.AnimModifierRegistry` class to see all available modifiers and see how you can register you own.  
+If you have any questions about making an actual client sided modifier go bother KosmX about it: https://discord.com/invite/x22jkxRpsD
