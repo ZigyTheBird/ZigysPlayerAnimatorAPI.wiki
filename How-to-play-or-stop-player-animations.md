@@ -19,3 +19,4 @@ Set the numerical ones to -1 in order to use the default value.
 * important: Important animations cannot be overriden by unimportant and EmoteCraft ones.
 * playerParts: A Java class for disabling modification of certain player parts. Can be represented by strings for commands but for now just set it as null.
 * modifiers: You can find out more about those in their dedicated wiki page.
+* replaceTick: Only found in the Java client side methods if set to false the new animation playing will start where the previous one left off.
