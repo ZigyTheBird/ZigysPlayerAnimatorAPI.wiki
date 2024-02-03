@@ -1,4 +1,4 @@
-([![npm module]](https://www.npmjs.com/package/github-wiki-sidebar)
+((https://www.npmjs.com/package/github-wiki-sidebar)
 
   * [Getting Started](./Getting-Started)
   * [Editing How to play or stop player animations](./Editing-How-to-play-or-stop-player-animations)
