@@ -1,1 +1,35 @@
-Welcome to the ZigysPlayerAnimatorAPI wiki!
+# Include in your dev environment
+
+ForgeGradle
+```
+repositories {
+    (...)
+	maven {
+		name "zigythebirdMods"
+		url "https://maven.zigythebird.com/mods"
+	}
+
+    dependencies {
+        implementation fg.deobf("zigy.playeranimatorapi:playeranimatorapi-fabric-1.20.1:1.0.0")
+    }
+}
+```
+
+Fabric/Architectury Loom
+```
+repositories {
+    (...)
+	maven {
+		name "zigythebirdMods"
+		url "https://maven.zigythebird.com/mods"
+	}
+
+    dependencies {
+        modImplementation "zigy.playeranimatorapi:playeranimatorapi-fabric-1.20.1:1.0.0"
+    }
+}
+```
+
+You also need the Player Animator library as a dependency:  
+https://github.com/KosmX/minecraftPlayerAnimator
+
