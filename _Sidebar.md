@@ -1,5 +1,3 @@
-(
-
   * [Getting Started](./Getting-Started)
   * [Editing How to play or stop player animations](./Editing-How-to-play-or-stop-player-animations)
   * [Modifiers](./Modifiers)
