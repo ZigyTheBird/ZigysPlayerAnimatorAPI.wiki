@@ -1,5 +1,5 @@
   * [Getting Started](./Getting-Started)
-  * [Editing How to play or stop player animations](./Editing-How-to-play-or-stop-player-animations)
+  * [How to play or stop player animations](./How-to-play-or-stop-player-animations)
   * [Modifiers](./Modifiers)
   * [Conditional Animations](./Conditional-Animations)
   * [Player animations with models](./Player-animations-with-models)
