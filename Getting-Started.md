@@ -31,5 +31,6 @@ repositories {
 ```
 
 You also need the Player Animator library as a dependency:  
-https://github.com/KosmX/minecraftPlayerAnimator
-
+https://github.com/KosmX/minecraftPlayerAnimator  
+Player models for actually animating:  
+https://github.com/KosmX/emotes/tree/dev/blender
