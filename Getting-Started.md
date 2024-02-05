@@ -34,3 +34,7 @@ You also need the Player Animator library as a dependency:
 https://github.com/KosmX/minecraftPlayerAnimator  
 Player models for actually animating:  
 https://github.com/KosmX/emotes/tree/dev/blender
+
+# Mod Downloads
+CurseForge: https://www.curseforge.com/minecraft/mc-mods/zigys-player-animator-api  
+Modrinth: Still under review :/
