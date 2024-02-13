@@ -37,4 +37,4 @@ https://github.com/KosmX/emotes/tree/dev/blender
 
 # Mod Downloads
 CurseForge: https://www.curseforge.com/minecraft/mc-mods/zigys-player-animator-api  
-Modrinth: Still under review :/
+Modrinth: https://modrinth.com/mod/playeranimatorapi
