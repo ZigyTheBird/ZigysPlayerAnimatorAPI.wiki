@@ -10,7 +10,7 @@ repositories {
 	}
 
     dependencies {
-        implementation fg.deobf("zigy.playeranimatorapi:playeranimatorapi-fabric-1.20.1:1.0.0")
+        implementation fg.deobf("zigy.playeranimatorapi:playeranimatorapi-fabric-1.20.1:1.0.1")
     }
 }
 ```
@@ -25,7 +25,7 @@ repositories {
 	}
 
     dependencies {
-        modImplementation "zigy.playeranimatorapi:playeranimatorapi-fabric-1.20.1:1.0.0"
+        modImplementation "zigy.playeranimatorapi:playeranimatorapi-fabric-1.20.1:1.0.1"
     }
 }
 ```
