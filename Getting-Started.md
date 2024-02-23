@@ -11,9 +11,9 @@ repositories {
 
     dependencies {
         //The 100000000th mod used to do multi-loader stuff.
-        implementation fg.deobf("zigy.zigysmultiloaderutils:zigysmultiloaderutils-forge-1.20.1:1.0.0")
+        implementation fg.deobf("zigy.zigysmultiloaderutils:zigysmultiloaderutils-forge-1.20.1:1.0.1")
 
-        implementation fg.deobf("zigy.playeranimatorapi:playeranimatorapi-forge-1.20.1:1.0.1")
+        implementation fg.deobf("zigy.playeranimatorapi:playeranimatorapi-forge-1.20.1:1.1.0")
     }
 }
 ```
@@ -29,9 +29,9 @@ repositories {
 
     dependencies {
         //The 100000000th mod used to do multi-loader stuff.
-        modImplementation "zigy.zigysmultiloaderutils:zigysmultiloaderutils-fabric-1.20.1:1.0.0"
+        modImplementation "zigy.zigysmultiloaderutils:zigysmultiloaderutils-fabric-1.20.1:1.0.1"
 
-        modImplementation "zigy.playeranimatorapi:playeranimatorapi-fabric-1.20.1:1.0.1"
+        modImplementation "zigy.playeranimatorapi:playeranimatorapi-fabric-1.20.1:1.1.0"
     }
 }
 ```
