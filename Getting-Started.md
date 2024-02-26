@@ -14,7 +14,7 @@ repositories {
         //This is included by the mod itself.
         implementation fg.deobf("zigy.zigysmultiloaderutils:zigysmultiloaderutils-forge-1.20.1:1.0.1")
 
-        implementation fg.deobf("zigy.playeranimatorapi:playeranimatorapi-forge-1.20.1:1.1.0")
+        implementation fg.deobf("zigy.playeranimatorapi:playeranimatorapi-forge-1.20.1:1.1.1")
     }
 }
 ```
@@ -33,7 +33,7 @@ repositories {
         //This is included by the mod itself.
         modImplementation "zigy.zigysmultiloaderutils:zigysmultiloaderutils-fabric-1.20.1:1.0.1"
 
-        modImplementation "zigy.playeranimatorapi:playeranimatorapi-fabric-1.20.1:1.1.0"
+        modImplementation "zigy.playeranimatorapi:playeranimatorapi-fabric-1.20.1:1.1.1"
     }
 }
 ```
