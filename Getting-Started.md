@@ -44,5 +44,5 @@ Player models for actually animating:
 https://github.com/KosmX/emotes/tree/dev/blender
 
 # Mod Downloads
-CurseForge: https://www.curseforge.com/minecraft/mc-mods/zigys-player-animator-api  
+CurseForge: https://www.curseforge.com/minecraft/mc-mods/playeranimatorapi
 Modrinth: https://modrinth.com/mod/playeranimatorapi
