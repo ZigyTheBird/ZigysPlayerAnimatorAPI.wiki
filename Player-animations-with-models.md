@@ -1,5 +1,5 @@
 This feature requires AzureLib to be installed (GeckoLib support coming whenever 1.21 releases).  
-Builtin example triggered using the command `/playPlayerAnimation @s playeranimatorapi:gecko`  
+Builtin example triggered using the command `/playPlayerAnimation @p playeranimatorapi:gecko`  
 ![gecko](https://github.com/ZigyTheBird/ZigysPlayerAnimatorAPI/assets/105124180/48e2d954-3acf-4f8a-a843-95e909147af0)  
 To do this simply add any bones/cubes you want to the base player model and animate them.
 Export the animations and put them in the player_animation folder under the assets folder (Or just use a Blender emote if you want).  
