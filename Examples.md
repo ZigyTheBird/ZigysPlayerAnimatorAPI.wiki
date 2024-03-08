@@ -13,7 +13,7 @@
 <details>
 <summary>Command</summary>
 <pre>
-/playPlayerAnimation @s playeranimatorapi:wave
+/playPlayerAnimation @p playeranimatorapi:wave
 </pre>
 </details>
 
@@ -38,7 +38,7 @@ You can see vanilla animations apply to the left arm too!
 <details>
 <summary>Command</summary>
 <pre>
-/playPlayerAnimation @s playeranimatorapi:wave -1 -1 false false "axq5j8jrytibv8jj" null
+/playPlayerAnimation @p playeranimatorapi:wave -1 -1 false false "axq5j8jrytibv8jj" null
 </pre>
 </details>
 
@@ -59,6 +59,6 @@ You can see the wave animation now applies to the right arm instead of the left 
 <details>
 <summary>Command</summary>
 <pre>
-/playPlayerAnimation @s playeranimatorapi:wave -1 -1 false false null "player-animator:mirror"
+/playPlayerAnimation @p playeranimatorapi:wave -1 -1 false false null "player-animator:mirror"
 </pre>
 </details>
