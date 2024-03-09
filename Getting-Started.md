@@ -1,6 +1,6 @@
 # Include in your dev environment
 
-ForgeGradle
+Maven
 ```
 repositories {
     (...)
@@ -8,33 +8,48 @@ repositories {
 		name "zigythebirdMods"
 		url "https://maven.zigythebird.com/mods"
 	}
-
-    dependencies {
-        //The 100000000th mod used to do multi-loader stuff.
-        //This is included by the mod itself.
-        implementation fg.deobf("zigy.zigysmultiloaderutils:zigysmultiloaderutils-forge-1.20.1:1.0.1")
-
-        implementation fg.deobf("zigy.playeranimatorapi:playeranimatorapi-forge-1.20.1:1.1.2")
-    }
 }
 ```
 
-Fabric/Architectury Loom
+ForgeGradle
 ```
-repositories {
-    (...)
-	maven {
-		name "zigythebirdMods"
-		url "https://maven.zigythebird.com/mods"
-	}
+dependencies {
+    //The 100000000th mod used to do multi-loader stuff.
+    //This is included by the mod itself.
+    implementation fg.deobf("zigy.zigysmultiloaderutils:zigysmultiloaderutils-forge-1.20.1:1.2.0")
 
-    dependencies {
-        //The 100000000th mod used to do multi-loader stuff.
-        //This is included by the mod itself.
-        modImplementation "zigy.zigysmultiloaderutils:zigysmultiloaderutils-fabric-1.20.1:1.0.1"
+    implementation fg.deobf("zigy.playeranimatorapi:playeranimatorapi-forge-1.20.1:1.2.0")
+}
+```
+Architectury Loom (Common)
+```
+dependencies {
+    //The 100000000th mod used to do multi-loader stuff.
+    //This is included by the mod itself.
+    modImplementation "zigy.zigysmultiloaderutils:zigysmultiloaderutils-common-1.20.1:1.2.0"
 
-        modImplementation "zigy.playeranimatorapi:playeranimatorapi-fabric-1.20.1:1.1.2"
-    }
+    modImplementation "zigy.playeranimatorapi:playeranimatorapi-common-1.20.1:1.2.0"
+}
+```
+
+Fabric Loom
+```
+dependencies {
+    //The 100000000th mod used to do multi-loader stuff.
+    //This is included by the mod itself.
+    modImplementation "zigy.zigysmultiloaderutils:zigysmultiloaderutils-fabric-1.20.1:1.2.0"
+
+    modImplementation "zigy.playeranimatorapi:playeranimatorapi-fabric-1.20.1:1.2.0"
+}
+
+Architectury Loom (Forge)
+```
+dependencies {
+    //The 100000000th mod used to do multi-loader stuff.
+    //This is included by the mod itself.
+    modImplementation "zigy.zigysmultiloaderutils:zigysmultiloaderutils-forge-1.20.1:1.2.0"
+
+    modImplementation "zigy.playeranimatorapi:playeranimatorapi-forge-1.20.1:1.2.0"
 }
 ```
 
