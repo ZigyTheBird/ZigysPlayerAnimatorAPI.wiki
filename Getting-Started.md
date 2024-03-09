@@ -41,6 +41,7 @@ dependencies {
 
     modImplementation "zigy.playeranimatorapi:playeranimatorapi-fabric-1.20.1:1.2.0"
 }
+```
 
 Architectury Loom (Forge)
 ```
