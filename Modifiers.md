@@ -13,7 +13,7 @@ Take a look at this example:
         PlayerAnimAPI.playPlayerAnim(level, player, anim, null, new ArrayList<>(){{add(new CommonModifier(LENGTH_MODIFIER, json));}}, true);
     } 
 ```
-</details>  
 As you can see we made a CommonModifier with the ResourceLocation of the length modifier and put it's desiredLength value inside a new JsonObject.  
-Take a look at the `zigy.playeranimatorapi.registry.AnimModifierRegistry` class to see all available modifiers and see how you can register you own.  
+Take a look [here](https://github.com/ZigyTheBird/ZigysPlayerAnimatorAPI/blob/dev/common/src/main/java/zigy/playeranimatorapi/registry/AnimModifierRegistry.java) to see all available modifiers and see how you can register you own.  
 If you have any questions about making an actual client sided modifier go bother KosmX about it: https://discord.com/invite/x22jkxRpsD
+</details>
