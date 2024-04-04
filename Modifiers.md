@@ -3,6 +3,7 @@ Since modifiers are client side only this API has a class called CommonModifer.
 It's constructor takes a ResourceLocation and a JsonObject for holding data.  
 Take a look at this example:
 <details><summary>For Java</summary>
+
 ```
     public static final ResourceLocation LENGTH_MODIFIER = new ResourceLocation("playeranimatorapi", "length");
 
