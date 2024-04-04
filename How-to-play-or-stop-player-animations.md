@@ -14,8 +14,7 @@ Set the numerical ones to -1 in order to use the default value.
 * Player/Level: Pretty self explanatory.
 * animationID: Just a ResourceLocation that points to the animation.
 * fadeLength: How long it takes to transition to your animation (in ticks).
-* easeID: Give the `dev.kosmx.playerAnim.core.util.Ease` class a good look.
-* firstPersonEnabled: Whether your animation gets played in first person (Like Better Combat)
+* easeID: [Here](https://github.com/ZigyTheBird/ArmsAndArtillery) is a list of all different eases and their IDs. (Some might not apply to custom models)   * firstPersonEnabled: Whether your animation gets played in first person (Like Better Combat)
 * important: Important animations cannot be overriden by unimportant and EmoteCraft ones.
 * playerParts: A Java class for disabling modification of certain player parts. Can be represented by strings for commands but for now just set it as null.
 * modifiers: You can find out more about those in their dedicated wiki page.
