@@ -13,7 +13,6 @@ Take a look at this example:
     } 
 ```
 </details>
-  
 As you can see we made a CommonModifier with the ResourceLocation of the length modifier and put it's desiredLength value inside a new JsonObject.  
 Take a look at the `zigy.playeranimatorapi.registry.AnimModifierRegistry` class to see all available modifiers and see how you can register you own.  
 If you have any questions about making an actual client sided modifier go bother KosmX about it: https://discord.com/invite/x22jkxRpsD
