@@ -19,5 +19,13 @@ If you have any questions about making an actual client sided modifier go bother
 </details>  
 
 There is an example for commands in the dedicated examples section showing you how to use the mirror modifier. 
-You can't pass in arguments for modifiers as of the time of writing so not all of them will be usable with commands.  
-As of the time of writing the `playeranimatorapi:mirror` and `playeranimatorapi:mirroronalthand` are the only usable ones with commands, the latter mirroring the animation if the player has their left hand set and their main one.
+You can't pass in additional arguments in the form of jsons for modifiers with commands as of the time of writing so not all of them will be usable with commands.  
+You can use multiple modifiers with commands for example if you wanted to use the modifiers `examplemod:modifier` and `examplemod:modifier2` you would set this as the modifiers parameter: `"examplemod:modifier;examplemod:modifier2"` dividing the IDs with a semicolon.
+
+# List of Modifiers
+* `player-animator:mirror`: Mirrors the animation.  
+* `player-animator:speed`: Multiplies the speed of the animation by the float "speed" value in the provided JsonObject.  
+* `playeranimatorapi:length`: Sets the length of the animation in seconds to the float value "desiredLength" in the provided JsonObject.  
+* `playeranimatorapi:mirroronalthand`: Mirrors the animation if the player has their left hand set as their main hand.  
+* `playeranimatorapi:headposboundcamera`: Makes the camera move with the head animation.  
+* `playeranimatorapi:headrotboundcamera`: Makes the camera rotate with the head animation.
