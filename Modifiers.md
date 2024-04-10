@@ -1,9 +1,11 @@
 Modifiers... well modify the player animation.  
-Since modifiers are client side only this API has a class called CommonModifer.  
-It's constructor takes a ResourceLocation and a JsonObject for holding data.  
-Take a look at this example:
+They are very useful tools for changing aspects of an animation during runtime so see how to use them here.  
+
 <details><summary>For Java</summary>
 
+Since modifiers are client side only this API has a class called CommonModifer.  
+It's constructor takes a ResourceLocation and a JsonObject for holding data.  
+Here is an example for Java:
 ```
     public static final ResourceLocation LENGTH_MODIFIER = new ResourceLocation("playeranimatorapi", "length");
 
