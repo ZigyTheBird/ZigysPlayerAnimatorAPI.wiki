@@ -23,7 +23,7 @@ If you have any questions about making an actual client sided modifier go bother
 <details><summary>Using commands</summary>
 
 There is an example for commands in the dedicated examples section showing you how to use the mirror modifier.  
-You can't pass in additional arguments in the form of jsons for modifiers with commands as of the time of writing so not all of them will be usable with commands.  
+You can't pass in additional arguments for modifiers with commands as of the time of writing so some like the speed modifier won't be usable.  
 You can use multiple modifiers with commands for example if you wanted to use the modifiers `examplemod:modifier` and `examplemod:modifier2` you would set this as the modifiers parameter: `"examplemod:modifier;examplemod:modifier2"` dividing the IDs with a semicolon.
 </details>  
 
