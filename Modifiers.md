@@ -16,11 +16,14 @@ Take a look at this example:
 As you can see we made a CommonModifier with the ResourceLocation of the length modifier and put it's desiredLength value inside a new JsonObject.  
 Take a look [here](https://github.com/ZigyTheBird/ZigysPlayerAnimatorAPI/blob/dev/common/src/main/java/zigy/playeranimatorapi/registry/AnimModifierRegistry.java) to see all available modifiers and see how you can register you own.  
 If you have any questions about making an actual client sided modifier go bother KosmX about it [here](https://discord.com/invite/x22jkxRpsD).
-</details>  
+</details>
+
+<details><summary>For Commands</summary>
 
 There is an example for commands in the dedicated examples section showing you how to use the mirror modifier.  
 You can't pass in additional arguments in the form of jsons for modifiers with commands as of the time of writing so not all of them will be usable with commands.  
 You can use multiple modifiers with commands for example if you wanted to use the modifiers `examplemod:modifier` and `examplemod:modifier2` you would set this as the modifiers parameter: `"examplemod:modifier;examplemod:modifier2"` dividing the IDs with a semicolon.
+</details>  
 
 # List of Modifiers
 * `player-animator:mirror`: Mirrors the animation.  
