@@ -18,7 +18,7 @@ Take a look [here](https://github.com/ZigyTheBird/ZigysPlayerAnimatorAPI/blob/de
 If you have any questions about making an actual client sided modifier go bother KosmX about it [here](https://discord.com/invite/x22jkxRpsD).
 </details>  
 
-There is an example for commands in the dedicated examples section showing you how to use the mirror modifier. 
+There is an example for commands in the dedicated examples section showing you how to use the mirror modifier.  
 You can't pass in additional arguments in the form of jsons for modifiers with commands as of the time of writing so not all of them will be usable with commands.  
 You can use multiple modifiers with commands for example if you wanted to use the modifiers `examplemod:modifier` and `examplemod:modifier2` you would set this as the modifiers parameter: `"examplemod:modifier;examplemod:modifier2"` dividing the IDs with a semicolon.
 
