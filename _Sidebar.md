@@ -1,4 +1,5 @@
   * [Getting Started](./Getting-Started)
+  * [How to make an animation](./How-to-make-an-animation)
   * [How to play or stop player animations](./How-to-play-or-stop-player-animations)
   * [Modifiers](./Modifiers)
   * [Conditional Animations](./Conditional-Animations)
