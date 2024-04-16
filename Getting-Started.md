@@ -1,7 +1,7 @@
 # Introduction
 Hello there!  
 This mod relies on the [Player Animator](https://github.com/KosmX/minecraftPlayerAnimator) mod for actually animating the player so you will need to add it to the dependencies it as well.  
-You can find the essentials for animating the player [here](https://github.com/ZigyTheBird/ZigysPlayerAnimatorAPI/wiki/How-to-make-an-animation) and [here](https://github.com/ZigyTheBird/ZigysPlayerAnimatorAPI/wiki/How-to-play-or-stop-player-animations), If you are a beginner then the other wiki pages might cause a lot of confusion.  
+You can find the essentials for animating the player [here](https://github.com/ZigyTheBird/ZigysPlayerAnimatorAPI/wiki/How-to-make-an-animation) and [here](https://github.com/ZigyTheBird/ZigysPlayerAnimatorAPI/wiki/How-to-play-or-stop-player-animations), if you are a beginner then the other wiki pages might cause a lot of confusion.  
 You can see examples of the features of the mod being used [here](https://github.com/ZigyTheBird/ZigysPlayerAnimatorAPI/wiki/Examples).  
 If you ever need any help contact me on discord my username is `zigythebird`.  
 This relatively ambitious mod is only maintained by one person (me) so if you spot any bugs be sure to make a [GitHub issue](https://github.com/ZigyTheBird/ZigysPlayerAnimatorAPI/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc).
