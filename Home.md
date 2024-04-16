@@ -1,3 +1,3 @@
 Uh welcome I guess.  
 Nothing to see here.  
-Take a look at the list to the right.
+Go [here](https://github.com/ZigyTheBird/ZigysPlayerAnimatorAPI/wiki/Getting-Started) to get started.
