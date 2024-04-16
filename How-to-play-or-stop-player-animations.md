@@ -1,5 +1,6 @@
 # Using Java code
-Simply use the PlayerAnimAPI class on server side or the PlayerAnimAPIClient for.. you get it.  
+Simply use the `PlayerAnimAPI` class on server side or the `PlayerAnimAPIClient` for.. you get it.  
+THE `PlayerAnimAPI` CLASS SENDS A PACKET TO THE CLIENT IN ORDER TO PLAY AN ANIMATION YOU DON'T HAVE TO DO IT YOURSELF.  
 The methods have Java docs so you should be fine on that front just choose the method that best fits what you want to do.
 
 # Using commands
