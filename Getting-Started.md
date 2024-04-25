@@ -29,9 +29,9 @@ ForgeGradle
 dependencies {
     //The 100000000th mod used to do multi-loader stuff.
     //This is included by the mod itself.
-    implementation fg.deobf("zigy.zigysmultiloaderutils:zigysmultiloaderutils-forge-$project.minecraft_version:1.2.2")
+    implementation fg.deobf("zigy.zigysmultiloaderutils:zigysmultiloaderutils-forge-$project.minecraft_version:1.2.3")
 
-    implementation fg.deobf("zigy.playeranimatorapi:playeranimatorapi-forge-$project.minecraft_version:1.3.2")
+    implementation fg.deobf("zigy.playeranimatorapi:playeranimatorapi-forge-$project.minecraft_version:1.3.3")
 }
 ```
 Architectury Loom (Common)
@@ -39,9 +39,9 @@ Architectury Loom (Common)
 dependencies {
     //The 100000000th mod used to do multi-loader stuff.
     //This is included by the mod itself.
-    modImplementation "zigy.zigysmultiloaderutils:zigysmultiloaderutils-common-$rootProject.minecraft_version:1.2.2"
+    modImplementation "zigy.zigysmultiloaderutils:zigysmultiloaderutils-common-$rootProject.minecraft_version:1.2.3"
 
-    modImplementation "zigy.playeranimatorapi:playeranimatorapi-common-$rootProject.minecraft_version:1.3.2"
+    modImplementation "zigy.playeranimatorapi:playeranimatorapi-common-$rootProject.minecraft_version:1.3.3"
 }
 ```
 
@@ -50,9 +50,9 @@ Fabric Loom
 dependencies {
     //The 100000000th mod used to do multi-loader stuff.
     //This is included by the mod itself.
-    modImplementation "zigy.zigysmultiloaderutils:zigysmultiloaderutils-fabric-$project.minecraft_version:1.2.2"
+    modImplementation "zigy.zigysmultiloaderutils:zigysmultiloaderutils-fabric-$project.minecraft_version:1.2.3"
 
-    modImplementation "zigy.playeranimatorapi:playeranimatorapi-fabric-$project.minecraft_version:1.3.2"
+    modImplementation "zigy.playeranimatorapi:playeranimatorapi-fabric-$project.minecraft_version:1.3.3"
 }
 ```
 
@@ -61,11 +61,11 @@ Architectury Loom (Forge)
 dependencies {
     //The 100000000th mod used to do multi-loader stuff.
     //This is included by the mod itself.
-    modImplementation "zigy.zigysmultiloaderutils:zigysmultiloaderutils-forge-$rootProject.minecraft_version:1.2.2"
+    modImplementation "zigy.zigysmultiloaderutils:zigysmultiloaderutils-forge-$rootProject.minecraft_version:1.2.3"
 
-    modImplementation "zigy.playeranimatorapi:playeranimatorapi-forge-$rootProject.minecraft_version:1.3.2"
+    modImplementation "zigy.playeranimatorapi:playeranimatorapi-forge-$rootProject.minecraft_version:1.3.3"
 
-    //External library included by the mod listed here because Architectury can be weird sometimes.
+    //You might run into problems with out this.
     implementation 'org.javassist:javassist:3.30.2-GA'
     forgeRuntimeLibrary 'org.javassist:javassist:3.30.2-GA'
 }
