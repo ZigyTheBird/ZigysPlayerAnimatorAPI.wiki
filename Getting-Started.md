@@ -14,7 +14,7 @@ Modrinth: https://modrinth.com/mod/playeranimatorapi
 This mod is currently maintained for Minecraft 1.20.4 and 1.20.1 although I won't make any promises about maintaining these versions in the future.  
 Pull requests that bring bug fixes and features from newer versions to old ones will be merged.  
 
-Latest version of playeranimatorapi: `1.3.3`
+Latest version of playeranimatorapi: `1.3.3`  
 Latest version of multiloaderutils: `1.2.3`
 
 Maven
