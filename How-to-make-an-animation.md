@@ -8,4 +8,4 @@ You can get help for animating the player [here](https://discord.gg/cQqVQGus85).
 [This](https://github.com/KosmX/minecraftPlayerAnimator/wiki/Animation-in-Minecraft) provides some information about animating in Blender.  
 You can get help with Blockbench [here](https://discord.com/invite/blockbench) and maybe [here](https://discord.gg/the-geckolib-project-730912704776110121).  
 Once you export your animation you have to place it at the `assets/<namespace>/player_animation` directory and that's about it. (With namespace being replaced with your mod ID)  
-IMPORTANT NOTE: THE NAME OF THE ANIMATION USED TO ACTUALLY PLAY IT IS THE ONE SET IN BLENDER/BLOCKBENCH NOT THE FILE NAME!
+IMPORTANT NOTE: THE NAME OF A BLOCKBENCH ANIMATION USED TO ACTUALLY PLAY IT IS THE ONE SET IN BLOCKBENCH NOT THE FILE NAME!
