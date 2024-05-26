@@ -14,8 +14,11 @@ Modrinth: https://modrinth.com/mod/playeranimatorapi
 This mod is currently maintained for Minecraft 1.20.4 and 1.20.1 although I won't make any promises about maintaining these versions in the future.  
 Pull requests that bring bug fixes and features from newer versions to old ones will be merged.  
 
-Latest version of playeranimatorapi: `1.3.4`  
-Latest version of multiloaderutils: `1.2.3` (`1.2.3-b` for 1.20.4 NeoForge)
+> [!NOTE]
+> For 1.20.1 replace `neoforge` with `forge`.
+
+Latest version of playeranimatorapi: `1.3.5`  
+Latest version of multiloaderutils: `1.2.4`
 
 Maven
 ```
@@ -34,9 +37,9 @@ ForgeGradle
 dependencies {
     //The 100000000th mod used to do multi-loader stuff.
     //This is included by the mod itself.
-    implementation fg.deobf("zigy.zigysmultiloaderutils:zigysmultiloaderutils-forge-$project.minecraft_version:$project.multiloaderutils_version")
+    implementation fg.deobf("com.zigythebird.multiloaderutils:zigysmultiloaderutils-neoforge-$project.minecraft_version:$project.multiloaderutils_version")
 
-    implementation fg.deobf("zigy.playeranimatorapi:playeranimatorapi-forge-$project.minecraft_version:$project.playeranimatorapi_version")
+    implementation fg.deobf("com.zigythebird.playeranimatorapi:playeranimatorapi-neoforge-$project.minecraft_version:$project.playeranimatorapi_version")
 }
 ```
 Architectury Loom (Common)
@@ -44,9 +47,9 @@ Architectury Loom (Common)
 dependencies {
     //The 100000000th mod used to do multi-loader stuff.
     //This is included by the mod itself.
-    modImplementation "zigy.zigysmultiloaderutils:zigysmultiloaderutils-common-$rootProject.minecraft_version:$rootProject.multiloaderutils_version"
+    modImplementation "com.zigythebird.multiloaderutils:zigysmultiloaderutils-common-$rootProject.minecraft_version:$rootProject.multiloaderutils_version"
 
-    modImplementation "zigy.playeranimatorapi:playeranimatorapi-common-$rootProject.minecraft_version:$rootProject.playeranimatorapi_version"
+    modImplementation "com.zigythebird.playeranimatorapi:playeranimatorapi-common-$rootProject.minecraft_version:$rootProject.playeranimatorapi_version"
 }
 ```
 
@@ -55,23 +58,19 @@ Fabric Loom
 dependencies {
     //The 100000000th mod used to do multi-loader stuff.
     //This is included by the mod itself.
-    modImplementation "zigy.zigysmultiloaderutils:zigysmultiloaderutils-fabric-$project.minecraft_version:$project.multiloaderutils_version"
+    modImplementation "com.zigythebird.multiloaderutils:zigysmultiloaderutils-fabric-$project.minecraft_version:$project.multiloaderutils_version"
 
-    modImplementation "zigy.playeranimatorapi:playeranimatorapi-fabric-$project.minecraft_version:$project.playeranimatorapi_version"
+    modImplementation "com.zigythebird.playeranimatorapi:playeranimatorapi-fabric-$project.minecraft_version:$project.playeranimatorapi_version"
 }
 ```
 
-Architectury Loom (Forge)
+Architectury Loom (Forge/NeoForge)
 ```
 dependencies {
     //The 100000000th mod used to do multi-loader stuff.
     //This is included by the mod itself.
-    modImplementation "zigy.zigysmultiloaderutils:zigysmultiloaderutils-forge-$rootProject.minecraft_version:$rootProject.multiloaderutils_version"
+    modImplementation "com.zigythebird.multiloaderutils:zigysmultiloaderutils-neoforge-$rootProject.minecraft_version:$rootProject.multiloaderutils_version"
 
-    modImplementation "zigy.playeranimatorapi:playeranimatorapi-forge-$rootProject.minecraft_version:$rootProject.playeranimatorapi_version"
-
-    //You might run into problems with out this.
-    implementation 'org.javassist:javassist:3.30.2-GA'
-    forgeRuntimeLibrary 'org.javassist:javassist:3.30.2-GA'
+    modImplementation "com.zigythebird.playeranimatorapi:playeranimatorapi-neoforge-$rootProject.minecraft_version:$rootProject.playeranimatorapi_version"
 }
 ``` 
