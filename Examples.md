@@ -86,7 +86,7 @@ This one contains two examples to see both the rotation and the movement of the 
 <details>
 <summary>Command</summary>
 <pre>
-/playPlayerAnimation @p playeranimatorapi:posboundtest -1 -1 false false null "playeranimatorapi:headposboundcamera;playeranimatorapi:headposboundcamera"  
-/playPlayerAnimation @p playeranimatorapi:geckoaxischecky -1 -1 false false null "playeranimatorapi:headposboundcamera;playeranimatorapi:headposboundcamera"
+/playPlayerAnimation @p playeranimatorapi:posboundtest -1 -1 false false null "playeranimatorapi:headrotboundcamera;playeranimatorapi:headposboundcamera"  
+/playPlayerAnimation @p playeranimatorapi:geckoaxischecky -1 -1 false false null "playeranimatorapi:headrotboundcamera;playeranimatorapi:headposboundcamera"
 </pre>
 </details>
