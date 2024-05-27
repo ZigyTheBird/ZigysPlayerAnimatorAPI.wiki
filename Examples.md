@@ -17,7 +17,7 @@
 </pre>
 </details>
 
-## PlayerParts showcase disabling left arm
+## PlayerParts showcase disabling left arm animations
 You can see vanilla animations apply to the left arm too!
 <details><summary>Java</summary> 
 <pre>
@@ -39,6 +39,30 @@ You can see vanilla animations apply to the left arm too!
 <summary>Command</summary>
 <pre>
 /playPlayerAnimation @p playeranimatorapi:wave -1 -1 -1 false "axq5j8jrytibv8jj" null
+</pre>
+</details>
+
+## PlayerParts showcase making the left arm invisible
+<details><summary>Java</summary> 
+<pre>
+    public static final ResourceLocation wave = new ResourceLocation("playeranimatorapi", "wave");
+    public static final PlayerParts partsInsisible() {
+        PlayerParts part = new PlayerParts();
+        part.leftArm.isVisible(false);
+        return part;
+    }
+
+<br>
+    public static void example(ServerLevel level, Player player) {
+        PlayerAnimAPI.playPlayerAnim(level, player, wave, partsInvisible(), null, -1);
+    }
+<br>
+</pre>
+</details>
+<details>
+<summary>Command</summary>
+<pre>
+/playPlayerAnimation @p playeranimatorapi:wave -1 -1 -1 false "axq5j8k4d6a163gf" null
 </pre>
 </details>
 
