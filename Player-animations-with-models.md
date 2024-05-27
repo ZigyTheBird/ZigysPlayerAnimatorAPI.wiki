@@ -1,4 +1,3 @@
-This feature requires AzureLib to be installed (GeckoLib support coming whenever 1.21 releases).   
 Allows you to add bones and cubes to the player model in blockbench and animate them!  
 Builtin example triggered using the command `/playPlayerAnimation @p playeranimatorapi:gecko`  
 ![gecko](https://github.com/ZigyTheBird/ZigysPlayerAnimatorAPI/assets/105124180/48e2d954-3acf-4f8a-a843-95e909147af0)  
@@ -10,6 +9,9 @@ Here is where you should put everything:
 * Animation: `assets/<namespace>/animations/player_animation/<name>.animation.json`
 * Model: `assets/<namespace>/geo/player_animation/<name>.geo.json`
 * Texture: `assets/<namespace>/textures/player_animation/<name>.png`
+
+> [!IMPORTANT]  
+> This feature requires AzureLib to be installed (GeckoLib support coming for 1.20.6+). 
 
 ## Now you should point the player animation to the gecko stuff.  
 
