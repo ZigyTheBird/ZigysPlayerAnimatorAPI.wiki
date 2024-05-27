@@ -18,7 +18,7 @@
 </details>
 
 ## PlayerParts showcase disabling left arm animations
-You can see vanilla animations apply to the left arm too!
+You can see vanilla animations apply to the left arm!
 <details><summary>Java</summary> 
 <pre>
     public static final ResourceLocation wave = new ResourceLocation("playeranimatorapi", "wave");
