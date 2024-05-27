@@ -30,7 +30,7 @@ You can see vanilla animations apply to the left arm too!
 
 <br>
     public static void example(ServerLevel level, Player player) {
-        PlayerAnimAPI.playPlayerAnim(level, player, wave, partsWithoutLeftArm(), null, false);
+        PlayerAnimAPI.playPlayerAnim(level, player, wave, partsWithoutLeftArm(), null, -1);
     }
 <br>
 </pre>
@@ -38,7 +38,7 @@ You can see vanilla animations apply to the left arm too!
 <details>
 <summary>Command</summary>
 <pre>
-/playPlayerAnimation @p playeranimatorapi:wave -1 -1 false false "axq5j8jrytibv8jj" null
+/playPlayerAnimation @p playeranimatorapi:wave -1 -1 -1 false "axq5j8jrytibv8jj" null
 </pre>
 </details>
 
@@ -51,7 +51,7 @@ You can see the wave animation now applies to the right arm instead of the left 
     public static final List<CommonModifier> MODIFIERS = new ArrayList<>(){{add(new CommonModifier(MIRROR, null));}};
 <br>
     public static void example(ServerLevel level, Player player) {
-        PlayerAnimAPI.playPlayerAnim(level, player, wave, null, MODIFIERS, false);
+        PlayerAnimAPI.playPlayerAnim(level, player, wave, null, MODIFIERS, -1);
     }
 <br>
 </pre>
@@ -59,7 +59,7 @@ You can see the wave animation now applies to the right arm instead of the left 
 <details>
 <summary>Command</summary>
 <pre>
-/playPlayerAnimation @p playeranimatorapi:wave -1 -1 false false null "player-animator:mirror"
+/playPlayerAnimation @p playeranimatorapi:wave -1 -1 -1 false null "player-animator:mirror"
 </pre>
 </details>
 
@@ -74,11 +74,11 @@ This one contains two examples to see both the rotation and the movement of the 
     public static final List<CommonModifier> MODIFIERS = new ArrayList<>(){{add(new CommonModifier(HEADPOSBOUNDCAMERA, null)); add(new CommonModifier(HEADROTBOUNDCAMERA, null));}};
 <br>
     public static void example(ServerLevel level, Player player) {
-        PlayerAnimAPI.playPlayerAnim(level, player, posboundtest, null, MODIFIERS, false);
+        PlayerAnimAPI.playPlayerAnim(level, player, posboundtest, null, MODIFIERS, -1);
     }
 
     public static void example2(ServerLevel level, Player player) {
-        PlayerAnimAPI.playPlayerAnim(level, player, geckoaxischecky, null, MODIFIERS, false);
+        PlayerAnimAPI.playPlayerAnim(level, player, geckoaxischecky, null, MODIFIERS, -1);
     }
 <br>
 </pre>
@@ -86,7 +86,7 @@ This one contains two examples to see both the rotation and the movement of the 
 <details>
 <summary>Command</summary>
 <pre>
-/playPlayerAnimation @p playeranimatorapi:posboundtest -1 -1 false false null "playeranimatorapi:headrotboundcamera;playeranimatorapi:headposboundcamera"  
-/playPlayerAnimation @p playeranimatorapi:geckoaxischecky -1 -1 false false null "playeranimatorapi:headrotboundcamera;playeranimatorapi:headposboundcamera"
+/playPlayerAnimation @p playeranimatorapi:posboundtest -1 -1 -1 false null "playeranimatorapi:headrotboundcamera;playeranimatorapi:headposboundcamera"  
+/playPlayerAnimation @p playeranimatorapi:geckoaxischecky -1 -1 -1 false null "playeranimatorapi:headrotboundcamera;playeranimatorapi:headposboundcamera"
 </pre>
 </details>
