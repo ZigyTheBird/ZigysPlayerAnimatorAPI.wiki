@@ -29,6 +29,7 @@ repositories {
 		name "zigythebirdMods"
 		url "https://maven.zigythebird.com/mods"
 	}
+    maven { url = "https://jitpack.io" }
 }
 ```
 
