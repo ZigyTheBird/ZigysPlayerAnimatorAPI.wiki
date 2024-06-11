@@ -13,7 +13,7 @@ Here is where you should put everything:
 > [!IMPORTANT]  
 > This feature requires AzureLib to be installed (GeckoLib support coming for 1.20.6+). 
 
-## Now you should point the player animation to the gecko stuff.  
+## Now you should point the player animation to the other resources.  
 
 <details><summary>For GeckoLib player animations</summary>
 
