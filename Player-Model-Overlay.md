@@ -44,7 +44,7 @@ Of course you can also point each animation to a seperate set of files if you wa
 
 <details><summary>For Blender player animations</summary>
 
-Add the line `"geckoResource": "<namespace>:<name>",` to the .emote file just like this:  
+Add the line `"geckoResource": "<namespace>:<name>",` to the animation file just like this:  
 ```
 {
     "name": "name",
