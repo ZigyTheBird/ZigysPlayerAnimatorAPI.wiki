@@ -29,7 +29,13 @@ repositories {
 		name "zigythebirdMods"
 		url "https://maven.zigythebird.com/mods"
 	}
+
+    //I use these mavens to add some mods to my dev env.
+    //I add some of them in order to add optional compatibility with them.
+    //If anyone knows how to make it so you don't need these mavens that would be helpful.
     maven { url = "https://jitpack.io" }
+    maven { url 'https://libs.azuredoom.com:4443/mods' }
+    maven { url 'https://api.modrinth.com/maven' }
 }
 ```
 
