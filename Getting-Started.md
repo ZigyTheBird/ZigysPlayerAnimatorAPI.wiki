@@ -39,14 +39,14 @@ repositories {
 }
 ```
 
-ForgeGradle
+NeoForge
 ```
 dependencies {
     //The 100000000th mod used to do multi-loader stuff.
     //This is included by the mod itself.
-    implementation fg.deobf("com.zigythebird.multiloaderutils:zigysmultiloaderutils-neoforge-$project.minecraft_version:$project.multiloaderutils_version")
+    implementation "com.zigythebird.multiloaderutils:zigysmultiloaderutils-neoforge-$project.minecraft_version:$project.multiloaderutils_version"
 
-    implementation fg.deobf("com.zigythebird.playeranimatorapi:playeranimatorapi-neoforge-$project.minecraft_version:$project.playeranimatorapi_version")
+    implementation "com.zigythebird.playeranimatorapi:playeranimatorapi-neoforge-$project.minecraft_version:$project.playeranimatorapi_version"
 }
 ```
 Architectury Loom (Common)
