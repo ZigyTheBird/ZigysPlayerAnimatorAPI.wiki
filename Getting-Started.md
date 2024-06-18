@@ -24,7 +24,6 @@ Maven
 ```
 repositories {
     (...)
-    mavenCentral()
 	maven {
 		name "zigythebirdMods"
 		url "https://maven.zigythebird.com/mods"
@@ -32,9 +31,16 @@ repositories {
 
     //For some external mods.  
     //You won't need to add any mods downloaded from these places as dependencies only player animator.  
+    mavenCentral()
     maven { url = "https://jitpack.io" }  
     maven { url 'https://libs.azuredoom.com:4443/mods' }  
     maven { url 'https://api.modrinth.com/maven' }  
+            maven {
+            url "https://cursemaven.com"
+            content {
+                includeGroup "curse.maven"
+            }
+        }
 }
 ```
 
