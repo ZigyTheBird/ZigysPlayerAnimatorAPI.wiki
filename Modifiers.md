@@ -16,6 +16,7 @@ Here is an example for Java:
     } 
 ```
 As you can see we made a CommonModifier with the ResourceLocation of the length modifier and put it's desiredLength value inside a new JsonObject.  
+A CommonModifier can also be constructed given an AbstractModifier on the client side, basically allowing you to make a new instance of a modifier and use it with the API.  
 Take a look [here](https://github.com/ZigyTheBird/ZigysPlayerAnimatorAPI/blob/dev/common/src/main/java/com/zigythebird/playeranimatorapi/registry/AnimModifierRegistry.java) to see all available modifiers or see how you can register you own.  
 Modifiers are part of the client side only Player Animator mod so if you want to make your own modifiers you can ask for help [here](https://discord.com/invite/x22jkxRpsD).
 </details>
