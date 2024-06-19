@@ -1,4 +1,5 @@
   * [Getting Started](./Getting-Started)
+  * [Features](./Features)
   * [How to make an animation](./How-to-make-an-animation)
   * [How to play or stop player animations](./How-to-play-or-stop-player-animations)
   * [Modifiers](./Modifiers)
