@@ -17,7 +17,7 @@ Pull requests that bring bug fixes and features from newer versions to old ones 
 > [!NOTE]
 > For 1.20.1 replace `neoforge` with `forge`.
 
-Latest version of playeranimatorapi: `2.0.3`  
+Latest version of playeranimatorapi: `2.0.4`  
 Latest version of multiloaderutils: `1.2.4`
 
 Maven
@@ -32,15 +32,8 @@ repositories {
     //For some external mods.  
     //You won't need to add any mods downloaded from these places as dependencies only player animator.  
     mavenCentral()
-    maven { url = "https://jitpack.io" }  
     maven { url 'https://libs.azuredoom.com:4443/mods' }  
     maven { url 'https://api.modrinth.com/maven' }  
-            maven {
-            url "https://cursemaven.com"
-            content {
-                includeGroup "curse.maven"
-            }
-        }
 }
 ```
 
