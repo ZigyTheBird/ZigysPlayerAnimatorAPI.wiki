@@ -8,6 +8,16 @@ The methods have Java docs so you should be fine on that front just choose the m
 The command for playing animations is /playPlayerAnimation and you can either just give it an animation ID or A LOT of paramaters which you will get introduced to further into this wiki page.  
 The command for stopping animations is /stopPlayerAnimation which takes the ID of the animation you want to cancel.
 
+You can play the animation in the simplest way possible like this:  
+`/playPlayerAnimation @p playeranimatorapi:wave`  
+Or you can play it in a more advanced way like this:  
+`/playPlayerAnimation @p playeranimatorapi:wave -1 -1 -1 false`  
+Or you can give it all the parameters like this:  
+`/playPlayerAnimation @p playeranimatorapi:wave -1 -1 -1 false "axq5j8jrytibv8jj" null`  
+
+YOU CANNOT PLAY AN ANIMATION LIKE THIS ❌❌❌:  
+`/playPlayerAnimation @p playeranimatorapi:wave -1`  
+
 ## Default values
 All paramaters except numerical ones can be set to null.  
 Set the numerical ones to -1 in order to use the default value.
