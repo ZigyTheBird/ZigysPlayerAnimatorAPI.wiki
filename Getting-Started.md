@@ -40,7 +40,7 @@ repositories {
 }
 ```
 
-NeoForge
+NeoGradle
 ```
 dependencies {
     //The 100000000th mod used to do multi-loader stuff.
