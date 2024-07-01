@@ -16,6 +16,10 @@ This mod is currently maintained for Minecraft 1.20.4 and 1.20.1 although I won'
 Pull requests that bring bug fixes and features from newer versions to old ones will be merged.  
 
 > [!NOTE]
+> The player animator mod is the only required dependancy. (Which you can include with your mod)  
+> All other dependancies are either included with the mod or optional.
+
+> [!NOTE]
 > For 1.20.1 replace `neoforge` with `forge`.
 
 Latest version of playeranimatorapi: `2.0.5`  
@@ -43,8 +47,6 @@ repositories {
 NeoGradle
 ```
 dependencies {
-    //The 100000000th mod used to do multi-loader stuff.
-    //This is included by the mod itself.
     implementation "com.zigythebird.multiloaderutils:zigysmultiloaderutils-neoforge-$project.minecraft_version:$project.multiloaderutils_version"
 
     implementation "com.zigythebird.playeranimatorapi:playeranimatorapi-neoforge-$project.minecraft_version:$project.playeranimatorapi_version"
@@ -53,8 +55,6 @@ dependencies {
 ForgeGradle (1.20.1 only)
 ```
 dependencies {
-    //The 100000000th mod used to do multi-loader stuff.
-    //This is included by the mod itself.
     implementation fg.deobf("com.zigythebird.multiloaderutils:zigysmultiloaderutils-forge-$project.minecraft_version:$project.multiloaderutils_version")
 
     implementation fg.deobf("com.zigythebird.playeranimatorapi:playeranimatorapi-forge-$project.minecraft_version:$project.playeranimatorapi_version")
@@ -64,8 +64,6 @@ dependencies {
 Architectury Loom (Common)
 ```
 dependencies {
-    //The 100000000th mod used to do multi-loader stuff.
-    //This is included by the mod itself.
     modImplementation "com.zigythebird.multiloaderutils:zigysmultiloaderutils-common-$rootProject.minecraft_version:$rootProject.multiloaderutils_version"
 
     modImplementation "com.zigythebird.playeranimatorapi:playeranimatorapi-common-$rootProject.minecraft_version:$rootProject.playeranimatorapi_version"
@@ -75,8 +73,6 @@ dependencies {
 Fabric Loom
 ```
 dependencies {
-    //The 100000000th mod used to do multi-loader stuff.
-    //This is included by the mod itself.
     modImplementation "com.zigythebird.multiloaderutils:zigysmultiloaderutils-fabric-$project.minecraft_version:$project.multiloaderutils_version"
 
     modImplementation "com.zigythebird.playeranimatorapi:playeranimatorapi-fabric-$project.minecraft_version:$project.playeranimatorapi_version"
@@ -86,8 +82,6 @@ dependencies {
 Architectury Loom (NeoForge)
 ```
 dependencies {
-    //The 100000000th mod used to do multi-loader stuff.
-    //This is included by the mod itself.
     modImplementation "com.zigythebird.multiloaderutils:zigysmultiloaderutils-neoforge-$rootProject.minecraft_version:$rootProject.multiloaderutils_version"
 
     modImplementation "com.zigythebird.playeranimatorapi:playeranimatorapi-neoforge-$rootProject.minecraft_version:$rootProject.playeranimatorapi_version"
