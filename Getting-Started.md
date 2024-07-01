@@ -16,7 +16,7 @@ This mod is currently maintained for Minecraft 1.20.4 and 1.20.1 although I won'
 Pull requests that bring bug fixes and features from newer versions to old ones will be merged.  
 
 > [!NOTE]
-> The player animator mod is the only required dependancy. (Which you can include with your mod)  
+> The [Player Animator](https://github.com/KosmX/minecraftPlayerAnimator) mod is the only required dependancy. (Which you can include with your mod)  
 > All other dependancies are either included with the mod or optional.
 
 > [!NOTE]
