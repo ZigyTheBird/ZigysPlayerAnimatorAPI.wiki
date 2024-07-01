@@ -25,7 +25,7 @@ Pull requests that bring bug fixes and features from newer versions to old ones 
 Latest version of playeranimatorapi: `2.0.5`  
 Latest version of multiloaderutils: `1.2.4`
 
-Maven
+Maven Repositories
 ```
 repositories {
     (...)
