@@ -11,7 +11,7 @@ Here is where you should put everything:
 * Texture: `assets/<namespace>/textures/player_animation/<name>.png`
 
 > [!IMPORTANT]  
-> This feature requires AzureLib to be installed (GeckoLib support coming for 1.20.6+). 
+> This feature requires AzureLib or GeckoLib to be installed. (GeckoLib only works on 1.21+)   
 
 ## Now you should point the player animation to the other resources.  
 
