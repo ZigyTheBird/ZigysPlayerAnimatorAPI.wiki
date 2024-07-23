@@ -12,7 +12,8 @@ CurseForge: https://www.curseforge.com/minecraft/mc-mods/playeranimatorapi
 Modrinth: https://modrinth.com/mod/playeranimatorapi
 
 # Including the library in your dev environment
-This mod is currently maintained for Minecraft 1.20.4 and 1.20.1 although I won't make any promises about maintaining these versions in the future.  
+MC versions with the mod: 1.21, 1.20.4, 1.20.1  
+I will prob stop maintaining the 1.20.4 version soon.  
 Pull requests that bring bug fixes and features from newer versions to old ones will be merged.  
 
 > [!NOTE]
