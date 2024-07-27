@@ -26,65 +26,74 @@ Pull requests that bring bug fixes and features from newer versions to old ones 
 Latest version of playeranimatorapi: `2.0.5`  
 Latest version of multiloaderutils: `1.2.4`
 
-Maven Repositories
+Maven Repository
 ```
-repositories {
-    (...)
 	maven {
 		name "zigythebirdMods"
 		url "https://maven.zigythebird.com/mods"
 	}
-
-    //For some external mods.  
-    //You won't need to add any mods downloaded from these places as dependencies only player animator.  
-    mavenCentral()
-    maven { url 'https://libs.azuredoom.com:4443/mods' }  
-    maven { url 'https://api.modrinth.com/maven' }  
-    maven { url "https://maven.terraformersmc.com/releases/" }
-    maven { url = "https://jitpack.io" }
-}
 ```
 
 NeoGradle
 ```
 dependencies {
-    implementation "com.zigythebird.multiloaderutils:zigysmultiloaderutils-neoforge-$project.minecraft_version:$project.multiloaderutils_version"
-
-    implementation "com.zigythebird.playeranimatorapi:playeranimatorapi-neoforge-$project.minecraft_version:$project.playeranimatorapi_version"
+    implementation ("com.zigythebird.playeranimatorapi:playeranimatorapi-neoforge-$project.minecraft_version:$project.playeranimatorapi_version", {
+        exclude group: "software.bernie.geckolib"
+        exclude group: "com.github.Virtuoel"
+        exclude group: "mod.azure.azurelib"
+        exclude group: "com.eliotlash.mclib"
+        exclude group: "maven.modrinth"
+    })
 }
 ```
 ForgeGradle (1.20.1 only)
 ```
 dependencies {
-    implementation fg.deobf("com.zigythebird.multiloaderutils:zigysmultiloaderutils-forge-$project.minecraft_version:$project.multiloaderutils_version")
-
-    implementation fg.deobf("com.zigythebird.playeranimatorapi:playeranimatorapi-forge-$project.minecraft_version:$project.playeranimatorapi_version")
+    implementation (fg.deobf("com.zigythebird.playeranimatorapi:playeranimatorapi-forge-$project.minecraft_version:$project.playeranimatorapi_version"), {
+        exclude group: "com.github.Virtuoel"
+        exclude group: "mod.azure.azurelib"
+        exclude group: "com.eliotlash.mclib"
+        exclude group: "maven.modrinth"
+    })
 }
 ```
 
 Architectury Loom (Common)
 ```
 dependencies {
-    modImplementation "com.zigythebird.multiloaderutils:zigysmultiloaderutils-common-$rootProject.minecraft_version:$rootProject.multiloaderutils_version"
-
-    modImplementation "com.zigythebird.playeranimatorapi:playeranimatorapi-common-$rootProject.minecraft_version:$rootProject.playeranimatorapi_version"
+    modImplementation ("com.zigythebird.playeranimatorapi:playeranimatorapi-common-$rootProject.minecraft_version:$rootProject.playeranimatorapi_version", {
+        exclude group: "software.bernie.geckolib"
+        exclude group: "com.github.Virtuoel"
+        exclude group: "mod.azure.azurelib"
+        exclude group: "com.eliotlash.mclib"
+        exclude group: "maven.modrinth"
+    })
 }
 ```
 
 Fabric Loom
 ```
 dependencies {
-    modImplementation "com.zigythebird.multiloaderutils:zigysmultiloaderutils-fabric-$project.minecraft_version:$project.multiloaderutils_version"
-
-    modImplementation "com.zigythebird.playeranimatorapi:playeranimatorapi-fabric-$project.minecraft_version:$project.playeranimatorapi_version"
+    modImplementation ("com.zigythebird.playeranimatorapi:playeranimatorapi-fabric-$project.minecraft_version:$project.playeranimatorapi_version", {
+        exclude group: "software.bernie.geckolib"
+        exclude group: "com.github.Virtuoel"
+        exclude group: "mod.azure.azurelib"
+        exclude group: "com.eliotlash.mclib"
+        exclude group: "net.fabricmc.fabric-api"
+        exclude group: "maven.modrinth"
+    })
 }
 ```
 
 Architectury Loom (NeoForge)
 ```
 dependencies {
-    modImplementation "com.zigythebird.multiloaderutils:zigysmultiloaderutils-neoforge-$rootProject.minecraft_version:$rootProject.multiloaderutils_version"
-
-    modImplementation "com.zigythebird.playeranimatorapi:playeranimatorapi-neoforge-$rootProject.minecraft_version:$rootProject.playeranimatorapi_version"
+    modImplementation ("com.zigythebird.playeranimatorapi:playeranimatorapi-neoforge-$rootProject.minecraft_version:$rootProject.playeranimatorapi_version", {
+        exclude group: "software.bernie.geckolib"
+        exclude group: "com.github.Virtuoel"
+        exclude group: "mod.azure.azurelib"
+        exclude group: "com.eliotlash.mclib"
+        exclude group: "maven.modrinth"
+    })
 }
 ``` 
