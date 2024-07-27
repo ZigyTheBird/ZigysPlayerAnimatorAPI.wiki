@@ -49,7 +49,7 @@ dependencies {
 ForgeGradle (1.20.1 only)
 ```
 dependencies {
-    implementation (fg.deobf("com.zigythebird.playeranimatorapi:playeranimatorapi-forge-$project.minecraft_version:$project.playeranimatorapi_version"), {
+    implementation fg.deobf("com.zigythebird.playeranimatorapi:playeranimatorapi-forge-$project.minecraft_version:$project.playeranimatorapi_version", {
         exclude group: "com.github.Virtuoel"
         exclude group: "mod.azure.azurelib"
         exclude group: "com.eliotlash.mclib"
