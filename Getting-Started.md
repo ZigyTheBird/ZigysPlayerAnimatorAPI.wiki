@@ -13,7 +13,6 @@ Modrinth: https://modrinth.com/mod/playeranimatorapi
 
 # Including the library in your dev environment
 MC versions with the mod: 1.21, 1.20.4, 1.20.1  
-I will prob stop maintaining the 1.20.4 version soon.  
 Pull requests that bring bug fixes and features from newer versions to old ones will be merged.  
 
 > [!NOTE]
@@ -23,7 +22,7 @@ Pull requests that bring bug fixes and features from newer versions to old ones 
 > [!NOTE]
 > For 1.20.1 replace `neoforge` with `forge`.
 
-Latest version of playeranimatorapi: `2.1.0`  
+Latest version of playeranimatorapi: `2.2.0` (2.1.0 for pre 1.21)  
 
 Maven Repository
 ```
