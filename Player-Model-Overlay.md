@@ -12,6 +12,7 @@ Here is where you should put everything:
 
 > [!IMPORTANT]  
 > This feature requires AzureLib or GeckoLib to be installed. (GeckoLib only works on 1.21+)   
+> Your player Blockbench models may be a bit bigger than the player in game so you might have to resize it.
 
 ## Now you should point the player animation to the other resources.  
 
