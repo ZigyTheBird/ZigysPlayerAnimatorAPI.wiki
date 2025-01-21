@@ -14,7 +14,7 @@ Here is where you should put everything:
 > Yes it's `player_animation` not `player_animations` since this whole system was written before the name change in 1.21.
 
 > [!IMPORTANT]  
-> This feature requires AzureLib or GeckoLib to be installed. (GeckoLib only works on 1.21+)   
+> This feature requires GeckoLib to be installed. (AzureLib for pre-1.21)   
 > Your player Blockbench models may be a bit bigger than the player in game so you might have to resize it.
 
 ## Now you should point the player animation to the other resources.  
