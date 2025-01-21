@@ -22,7 +22,10 @@ Pull requests that bring bug fixes and features from newer versions to old ones 
 > [!NOTE]
 > For 1.20.1 replace `neoforge` with `forge`.
 
-Latest version of playeranimatorapi: `2.2.1` (`2.1.1` for pre 1.21)  
+Latest version of the api per version:  
+ * `1.21`: 2.2.1
+ * `1.20.4`: 2.1.2
+ * `1.20.1`: 2.1.3
 
 Maven Repository
 ```
