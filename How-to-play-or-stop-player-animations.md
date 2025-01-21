@@ -20,7 +20,7 @@ YOU CANNOT PLAY AN ANIMATION LIKE THIS ❌❌❌:
 
 ## Default values
 All paramaters except numerical ones can be set to null.  
-Set the numerical ones to -1 in order to use the default value.
+Set the numerical ones to -1 in order to use the default value. (Except startTick the default value of which is 0.)  
 
 # The Paramaters
 * Player/Level: Pretty self explanatory.
@@ -32,3 +32,4 @@ Set the numerical ones to -1 in order to use the default value.
 * modifiers: You can find out more about those in their dedicated wiki page.
 * firstPersonEnabled: Whether or not your animation gets played in first person. (Like Better Combat)
 * replaceTick: Only found in the Java client side methods, if set to false the new animation playing will start where the previous one left off.
+* startTick: Starts the animation from this tick, will use the tick the animation being replaced is on if a negative value.  
