@@ -43,3 +43,4 @@ You can use multiple modifiers with commands for example if you wanted to use th
 * `playeranimatorapi:mirroronalthand`: Mirrors the animation if the player has their left hand set as their main hand.  
 * `playeranimatorapi:headposboundcamera`: Makes the camera move with the head animation.  
 * `playeranimatorapi:headrotboundcamera`: Makes the camera rotate with the head animation.
+* `playeranimatorapi:firstperson`: Recommended way to enable first persons anims. [Here is an example.](https://github.com/ZigyTheBird/ZigysPlayerAnimatorAPI/blob/dev/common/src/main/java/com/zigythebird/playeranimatorapi/example/FirstPersonExample.java)
