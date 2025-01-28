@@ -1,6 +1,7 @@
   * [Getting Started](./Getting-Started)
   * [How to make an animation](./How-to-make-an-animation)
   * [How to play or stop player animations](./How-to-play-or-stop-player-animations)
+  * [First Person Animations](./First-Person-Animations)
   * [Modifiers](./Modifiers)
   * [Conditional Animations](./Conditional-Animations)
   * [Player Model Overlay](./Player-Model-Overlay)
