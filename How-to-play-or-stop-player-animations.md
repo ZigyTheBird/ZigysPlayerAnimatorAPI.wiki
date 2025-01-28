@@ -20,7 +20,10 @@ YOU CANNOT PLAY AN ANIMATION LIKE THIS ❌❌❌:
 
 ## Default values
 All paramaters except numerical ones can be set to null.  
-Set the numerical ones to -1 in order to use the default value. (Except startTick the default value of which is 0.)  
+The default value for the priority paramater is 1000 which is what Emotecraft uses.  
+Animations like idle animations should have a lower priority number and important ones like attack animations should have a higher priority than 1000.  
+The startTick parameter should usually be set to 0.  
+All other numerical parameters other than those two can be set to -1 in order to use the default value.  
 
 # The Paramaters
 * Player/Level: Pretty self explanatory.
