@@ -17,6 +17,8 @@ Here is where you should put everything:
 > This feature requires GeckoLib to be installed. (AzureLib for pre-1.21)   
 > Your player Blockbench models may be a bit bigger than the player in game so you might have to resize it.
 
+If you are familiar with GeckoLib you may find the [GeckoControllerRegistry](https://github.com/ZigyTheBird/ZigysPlayerAnimatorAPI/blob/dev/common/src/main/java/com/zigythebird/playeranimatorapi/registry/GeckoControllerRegistry.java) class useful.
+
 ## Now you should point the player animation to the other resources.  
 
 <details><summary>For GeckoLib player animations</summary>
