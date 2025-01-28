@@ -31,7 +31,7 @@ All other numerical parameters other than those two can be set to -1 in order to
 * fadeLength: How long it takes to transition to your animation (in ticks).
 * easeID: [Here](https://github.com/ZigyTheBird/ArmsAndArtillery) is a list of all different eases and their IDs. (Some might not apply to custom models)  
 * priority: Self explanatory, 1000 by default. (Same value as Emotecraft)       
-* playerParts: A Java class for disabling modification of certain player parts. Can be represented by a string generated using [this](https://github.com/ZigyTheBird/PlayerPartEncoder/releases).  
+* playerParts: A Java class for disabling modification of certain player parts. Use [this](https://github.com/ZigyTheBird/PlayerPartEncoder/releases) for string form used in commands.  
 * modifiers: You can find out more about those in their dedicated wiki page.
 * firstPersonEnabled: Whether or not your animation gets played in first person. (Like Better Combat)
 * replaceTick: Only found in the Java client side methods, if set to false the new animation playing will start where the previous one left off.
