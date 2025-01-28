@@ -1,7 +1,5 @@
-When playing an animation if certain conditions are met they can be changed to that animation plus a specific extension.  
-For example by default if you play the animation `minecraft:example` and you start running the animation will switch to `minecraft:example_run`. (If it exists)  
-By default the mod uses the extensions `_run`, `_crouch`, `_crawl` and `_swim` which are all self explanatory.  
-You may add your own conditional animations for animations from your mod here is an example:  
+When playing an animation you can add certain criteria that once met will change the animation without resetting it's progress.  
+Here is an example of how you can use this feature:  
 ```
     public static void clientInit() {
         ConditionalAnimations.addModConditions("examplemod", ClientInit::getAnimationForCurrentConditions);
