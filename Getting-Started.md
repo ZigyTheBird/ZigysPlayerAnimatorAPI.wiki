@@ -32,7 +32,7 @@ Maven Repository
 
 gradle.properties
 ```
-playeranimatorapi_version=2.3.0
+playeranimatorapi_version=2.3.1
 ```
 
 NeoGradle
