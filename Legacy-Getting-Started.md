@@ -10,7 +10,7 @@ Pull requests that bring bug fixes and features from newer versions to old ones 
 
 Latest version of the api per version:  
  * `1.20.4`: 2.1.2
- * `1.20.1`: 2.1.3
+ * `1.20.1`: 2.1.4
 
 Maven Repository
 ```
