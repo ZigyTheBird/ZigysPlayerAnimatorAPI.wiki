@@ -38,6 +38,7 @@ You can use multiple modifiers with commands for example if you wanted to use th
 
 > [!CAUTION]
 > If you make a new CommonModifier instance using the constructor that takes an AbstractModifier as a paramater you CANNOT use it more than once!  
+> You MUST make a new instance of that AbstractModifier and another CommonModifier using that.  
 > This doesn't apply to CommonModifier instances made using IDs which can be reused as many times as you want.  
 
 # List of Modifiers
