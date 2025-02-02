@@ -27,6 +27,10 @@ A CommonModifier can also be constructed given an AbstractModifier on the client
 Take a look [here](https://github.com/ZigyTheBird/ZigysPlayerAnimatorAPI/blob/dev/common/src/main/java/com/zigythebird/playeranimatorapi/registry/AnimModifierRegistry.java) to see all available modifiers and the registerModifier method that will allow you to register your own modifiers on the CLIENT SIDE.  
 Once you register a modifier you can give it's ID to a CommonModifier and use it on both server and client side.  
 Modifiers are part of the client side only Player Animator mod so if you want to make your own modifiers you can ask for help [here](https://discord.com/invite/x22jkxRpsD). (But please look at the modifiers included with the mod by default before doing that)
+
+![CAUTION]
+> If you make a new CommonModifier instance using the constructor that takes an AbstractModifier as an paramater you CANNOT use it more than once!
+> This doesn't apply to CommonModifier instances made using IDs which can be reused as many times as you want.
 </details>
 
 <details><summary>Using commands</summary>
