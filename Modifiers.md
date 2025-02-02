@@ -37,8 +37,8 @@ You can use multiple modifiers with commands for example if you wanted to use th
 </details>  
 
 > [!CAUTION]
-> If you make a new CommonModifier instance using the constructor that takes an AbstractModifier as a paramater you CANNOT use it more than once!
-> This doesn't apply to CommonModifier instances made using IDs which can be reused as many times as you want.
+> If you make a new CommonModifier instance using the constructor that takes an AbstractModifier as a paramater you CANNOT use it more than once!  
+> This doesn't apply to CommonModifier instances made using IDs which can be reused as many times as you want.  
 
 # List of Modifiers
 * `player-animator:mirror`: Mirrors the animation.  
