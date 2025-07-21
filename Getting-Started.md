@@ -24,10 +24,10 @@ Pull requests that bring bug fixes and features from newer versions to old ones 
   
 Maven Repository
 ```
-	maven {
-		name "zigythebirdMods"
-		url "https://maven.zigythebird.com/mods"
-	}
+        maven {
+            name = "RedlanceMinecraft"
+            url = "https://repo.redlance.org/public"
+        }
 ```
 
 gradle.properties
