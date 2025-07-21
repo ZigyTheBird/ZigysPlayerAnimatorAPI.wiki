@@ -14,10 +14,10 @@ Latest version of the api per version:
 
 Maven Repository
 ```
-	maven {
-		name "zigythebirdMods"
-		url "https://maven.zigythebird.com/mods"
-	}
+        maven {
+            name = "RedlanceMinecraft"
+            url = "https://repo.redlance.org/public"
+        }
 ```
 
 NeoGradle
